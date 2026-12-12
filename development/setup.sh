@@ -22,6 +22,8 @@ python3 installer.py -j apps.json -t "$FRAPPE_BRANCH" -b "$BENCH_NAME" -s "$SITE
 
 cd "$BENCH_NAME"
 bench --site "$SITE_NAME" set-config developer_mode 1
+echo "Building the React frontend..."
+(cd apps/expandly_erp/expandly_erp/frontend && yarn install --frozen-lockfile && yarn build)
 bench --site "$SITE_NAME" clear-cache
 
 echo "Done. Start the server with: cd $BENCH_NAME && bench start"
