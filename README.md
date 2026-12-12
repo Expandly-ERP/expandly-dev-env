@@ -1,7 +1,7 @@
 # Expandly Dev Environment
 
 Shared development environment for the Expandly ERP graduation project
-(Frappe + ERPNext + the `graduation_erp` app), running in a VS Code Dev Container.
+(Frappe + ERPNext + the `expandly_erp` app), running in a VS Code Dev Container.
 
 ## Pinned versions
 
@@ -27,7 +27,7 @@ Config was copied from frappe_docker at commit `6876402a61a9dc100ce57a1dfaa18781
 ## First-time setup
 
 1. Clone this repo (inside WSL on Windows, not under C:\):
-   git clone https://github.com/MohamedxFawzi/expandly-dev-env.git
+   git clone https://github.com/Expandly-ERP/expandly-dev-env.git
    cd expandly-dev-env
 2. Open it in VS Code: `code .`
 3. Run "Dev Containers: Reopen in Container" and wait for the build.
@@ -43,7 +43,7 @@ To start over, delete `development/frappe-bench` and run it again.
 
 ## Working on the app
 
-- The app code lives in `development/frappe-bench/apps/graduation_erp`
+- The app code lives in `development/frappe-bench/apps/expandly_erp`
   (repo: Expandly_Erp_System).
 - Create a feature branch from `staging`, push it, and open a Pull Request into `staging`.
   Do not push directly to `staging`.
