@@ -26,16 +26,24 @@ Config was copied from frappe_docker at commit `6876402a61a9dc100ce57a1dfaa18781
 
 ## First-time setup
 
-1. Clone this repo (inside WSL on Windows, not under C:\):
+1. Clone this repo (inside WSL on Windows, not under `C:\`):
+   ```bash
    git clone https://github.com/Expandly-ERP/expandly-dev-env.git
    cd expandly-dev-env
-2. Open it in VS Code: `code .`
-3. Run "Dev Containers: Reopen in Container" and wait for the build.
-4. In the container terminal (prompt `frappe@...:/workspace/development$`):
+   ```
+2. Open it in VS Code:
+   ```bash
+   code .
+   ```
+3. Run **Dev Containers: Reopen in Container** and wait for the build.
+4. In the container terminal (prompt `frappe@...:/workspace/development$`), run the setup. It takes 10-20 minutes.
+   ```bash
    bash setup.sh
-   This takes 10-20 minutes.
+   ```
 5. Start the server:
+   ```bash
    cd frappe-bench && bench start
+   ```
 6. Open http://development.localhost:8000  (Administrator / admin)
 
 `setup.sh` refuses to run if `frappe-bench` already exists.
