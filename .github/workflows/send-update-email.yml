@@ -1,0 +1,49 @@
+name: Send Update Email
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  send-email:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Send email
+        uses: dawidd6/action-send-mail@v6
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+
+          username: ${{ secrets.GMAIL_USERNAME }}
+          password: ${{ secrets.GMAIL_APP_PASSWORD }}
+
+          subject: "Expandly Update - ${{ github.event.head_commit.message }}"
+
+          to: "ramezhussein32@gmail.com, nadaelswah9@gmail.com, ealaa7478@gmail.com, minavictor2000@gmail.com, jolie_y01161@cic-cairo.com, raneemelhenawyy@gmail.com, mostafa.ziddan@gmail.com, shoshogamal089@gmail.com"
+          from: "Mohamed Fawzi <${{ secrets.GMAIL_USERNAME }}>"
+          
+          body: |
+            Hi everyone,
+
+            A new update has been pushed to the Expandly development environment.
+
+            Commit:
+            ${{ github.event.head_commit.message }}
+
+            Author:
+            ${{ github.event.head_commit.author.name }}
+
+            You can review the changes directly on GitHub:
+
+            ${{ github.event.head_commit.url }}
+
+            Repository:
+            ${{ github.server_url }}/${{ github.repository }}
+
+            Please pull the latest changes before continuing development.
+
+            Thanks,
+            Mohamed
