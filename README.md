@@ -9,7 +9,7 @@ Shared development environment for the Expandly ERP graduation project
 |---|---|
 | Frappe | v16.62.2 |
 | ERPNext | v16.62.0 |
-| graduation_erp | `staging` branch of Expandly_Erp_System |
+| expandly_erp | `staging` branch of Expandly_Erp_System |
 | Python | 3.14 |
 | Node | v24 |
 | MariaDB | 11.8 |
